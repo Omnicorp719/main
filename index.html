@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="fr">
     <head>
     <meta charset="UTF-8">
@@ -325,6 +324,26 @@
 
 
 -->
+            <div class="article">
+                <button class="first" onclick="openModal(282)"><h2>La Sureté Publique lance le « sandwich garde à vue »</h2>
+                <img src="/img/surete-publique.webp" alt="La Sureté Publique lance le « sandwich garde à vue »"></button>
+                <p class="preview">Les équipes d’Eric Arella ne cuisinent pas que les témoins. Soucieuse de se montrer courtoise dans ses rapports avec les administrés et la société civile en général, la Sûreté Publique a décidé de proposer désormais aux témoins, auditionnés et gardés à vue, un casse-croûte qui doit aussi servir à briser la glace : le « sandwich garde à vue », autrement connu sous le sobriquet moins flatteur de sandwich poulet-avocat.</p>
+                <div class="button-group">
+                    <button onclick="openModal(282)">Lire plus</button>
+                    <button onclick="downloadPDF(282)">Télécharger en PDF</button>
+                </div>
+            </div> 
+
+            <div class="article">
+                <button class="first" onclick="openModal(281)"><h2>Tunnel Louis-II : le Grand Prix permanent ?</h2>
+                <img src="/img/tunnel-louis-ii.webp" alt="Tunnel Louis-II : le Grand Prix permanent ?"></button>
+                <p class="preview">Chez nous, les bolides se suivent et les accidents se répètent. Un nouveau spectaculaire carambolage dans le tunnel Louis-II vient rappeler que la Principauté n’est pas un circuit automobile permanent, n’en déplaise à certains amateurs de grosses cylindrées.<br>Il devait s’agir d’une bonne action. La balade s’est terminée aux urgences. Dimanche 6 décembre, une Ferrari Roma qui proposait des tours de la Principauté dans le cadre du Téléthon est entrée en collision avec un van dans le tunnel Louis-II. Bilan : cinq personnes évacuées vers le Centre hospitalier Princesse-Grace (CHPG), deux véhicules sérieusement endommagés et un tunnel fermé pendant plusieurs heures.<br>Fort heureusement, aucun blessé grave n’est à déplorer. Quatre hommes et une femme ont été pris en charge, dont une personne plus sérieusement touchée que les autres.</p>
+                <div class="button-group">
+                    <button onclick="openModal(281)">Lire plus</button>
+                    <button onclick="downloadPDF(281)">Télécharger en PDF</button>
+                </div>
+            </div> 
+
             <div class="article">
                 <button class="first" onclick="openModal(280)"><h2>Des immatriculations au-dessus des lois ?</h2>
                 <img src="/img/des-immatriculations-au-dessus-des-lois.webp" alt="Des immatriculations au-dessus des lois ?"></button>
@@ -7407,7 +7426,7 @@ bn bn                <img src="/img/greco.webp" alt="GRECO : Déshabillez-moi…
             },
             {
                 id: 'des-immatriculations-au-dessus-des-lois',
-                title: 'Des immatriculations au-dessus des lois ?',
+                title: 'Des immatriculations au-dessus des lois ?',
                 content: `
                 <p>Chez nous, la souveraineté semble bénéficier, chez certains automobilistes, d’une remarquable extension autoroutière étrangère. Et les frontières semblent avoir un fort pouvoir effaçant, comme une éponge sur un tableau blanc. Sitôt passée, pfuit, les prunes s’évanouissent plus vite que sur la table de l’épouse de François Premer, la fameuse Reine Claude.<br><br>
                 Le maire de Vintimille, Flavio Di Muro, vient de rappeler que les plaques minéralogiques monégasques ne constituaient pas un titre de noblesse juridique. Crime de lèse-majesté, assurément.<br><br>
@@ -7420,6 +7439,43 @@ bn bn                <img src="/img/greco.webp" alt="GRECO : Déshabillez-moi…
                 Au-delà des automobilistes mis en cause, c’est la responsabilité institutionnelle qui mérite d’être interrogée. Que vaut le prestige d’un État si les pays voisins doivent jouer les serruriers pour obtenir le respect de leurs lois ? Le prestige ne se décrète pas. La respectabilité ne s’immatricule pas. Et la souveraineté n’est pas un certificat de dispense de responsabilité. Le stade suprême du luxe ne serait donc plus de posséder ce que les autres ne peuvent s’offrir, mais de s’affranchir de ce à quoi les autres sont tenus.<br><br>
                 L’impunité serait-elle le stade suprême du luxe. À Monaco, certains semblent se croire au-dessus des lois. À Vintimille, quelques kilos de ferraille suffisent à remettre cette prétention à sa juste hauteur : celle d’une roue.</p>
                 <img src="/img/des-immatriculations-au-dessus-des-lois.webp" alt="Des immatriculations au-dessus des lois ?">
+                `
+            },
+            {
+                id: 'tunnel-louis-ii-le-grand-prix-permanent',
+                title: 'Tunnel Louis-II : le Grand Prix permanent ?',
+                content: `
+                <p>Chez nous, les bolides se suivent et les accidents se répètent. Un nouveau spectaculaire carambolage dans le tunnel Louis-II vient rappeler que la Principauté n’est pas un circuit automobile permanent, n’en déplaise à certains amateurs de grosses cylindrées.<br><br>
+                Il devait s’agir d’une bonne action. La balade s’est terminée aux urgences. Dimanche 6 décembre, une Ferrari Roma qui proposait des tours de la Principauté dans le cadre du Téléthon est entrée en collision avec un van dans le tunnel Louis-II. Bilan : cinq personnes évacuées vers le Centre hospitalier Princesse-Grace (CHPG), deux véhicules sérieusement endommagés et un tunnel fermé pendant plusieurs heures.<br><br>
+                Fort heureusement, aucun blessé grave n’est à déplorer. Quatre hommes et une femme ont été pris en charge, dont une personne plus sérieusement touchée que les autres.<br><br>
+                La Sûreté publique, sous la direction du parquet de Monaco, a ouvert une enquête afin de déterminer les circonstances exactes de l’accident.<br><br>
+                « Dans ce cadre, l’exploitation des images de vidéo-surveillance, des auditions de témoins ainsi que des analyses et des examens médicaux sont en cours. En outre, la conductrice du véhicule de marque Ferrari, âgée de 33 ans, de nationalité polonaise et non résidente en Principauté, a été placée en garde à vue afin de permettre le bon déroulement des investigations. »<br><br>
+                À ce stade, rien ne permet de préjuger de sa responsabilité.<br><br>
+                À force, le tunnel Louis-II pourrait presque prétendre au titre de plus coûteuse casse automobile au mètre carré du monde. Une sorte de cimetière des canassons. <br><br>
+                En mars 2026, une conductrice avait pulvérisé sa Ferrari à 190 km/h, sans faire de blessé. En 2025, une autre Ferrari avait violemment percuté un taxi dont le chauffeur avait miraculeusement réchappé. Plus tragiquement, en 2023, trois personnes avaient perdu la vie dans un accident au même endroit.<br><br>
+                Combien faudra-t-il encore de carrosseries italiennes froissées, de fermetures de tunnel et de passages aux urgences pour que l’on s’interroge sérieusement sur cette inquiétante récurrence ?<br><br>
+                Le prestige du Grand Prix de Monaco semble parfois entretenir une fâcheuse confusion entre route ouverte et piste de compétition. À ceci près que les automobilistes ordinaires, eux, ne disposent ni de combinaison ignifugée, ni de commissaires de piste, ni de dégagements de sécurité.<br><br>
+                Certains observateurs de la vie monégasque s’interrogent également sur le signal envoyé par les balades automobiles en GT de JMK en compagnie du prince souverain. Non qu’il soit évidemment possible d’établir un quelconque lien de causalité entre ces escapades et les accidents successifs, mais la question de l’exemplarité mérite d’être posée. À Monaco, où la communication institutionnelle est habituellement réglée au millimètre, la mise en scène de la passion automobile au plus haut sommet de l’État n’est pas nécessairement anodine.<br><br>
+                Comment promouvoir la prudence au volant tout en cultivant cette fascination pour la puissance mécanique, la vitesse et les bolides d’exception ?<br><br>
+                La possession d’une Ferrari n’est évidemment pas un délit. Elle ne constitue pas davantage un permis de s’affranchir du Code de la route.<br><br>
+                Dans un pays qui se targue d’être l’un des territoires les plus surveillés et les plus sécurisés au monde, la répétition de tels accidents a de quoi laisser perplexe.<br><br>
+                La Principauté dispose-t-elle des moyens de prévenir ces comportements plutôt que d’en constater, caméra après caméra, les conséquences ? La répression est-elle suffisamment dissuasive pour une clientèle auprès de laquelle le montant d’une contravention peut relever de l’argent de poche ?<br><br>
+                Monaco sait réglementer avec une précision remarquable les moindres aspects de la vie quotidienne. Il serait regrettable que cette rigueur s’émousse au bruit d’un moteur Ferrari.<br><br>
+                Le Grand Prix ne dure que quelques jours. Les Monégasques, eux, empruntent leurs routes toute l’année. Et le tunnel Louis-II n’a pas vocation à devenir le caveau des étalons cabrés.</p>
+                <img src="/img/tunnel-louis-ii.webp" alt="Tunnel Louis-II : le Grand Prix permanent ?">
+                `
+            },
+            {
+                id: 'la-surete-publique-lance-le-sandwich-garde-a-vue',
+                title: 'La Sureté Publique lance le « sandwich garde à vue »',
+                content: `
+                <p>Les équipes d’Eric Arella ne cuisinent pas que les témoins. Soucieuse de se montrer courtoise dans ses rapports avec les administrés et la société civile en général, la Sûreté Publique a décidé de proposer désormais aux témoins, auditionnés et gardés à vue, un casse-croûte qui doit aussi servir à briser la glace : le « sandwich garde à vue », autrement connu sous le sobriquet moins flatteur de sandwich poulet-avocat.<br><br>
+                Quand les interrogatoires durent longtemps, quand l’estomac crie famine (et ce alors même que l’interrogé reste parfois très mutique), il faut bien soulager le corps pour que, peut-être, la conscience accepte elle-aussi de se soulager dans une sorte de confession civique. Il faut se sustenter !<br><br>
+                L’avantage du sandwich poulet-avocat est qu’il est à la fois kasher et hallal sans être un étouffe-chrétien. Nos amis végans, pas très violents mais désireux de rester cohérents avec leurs principes, pourront se rabattre sur une version houmous-avocat. On sait tous qu’ils préfèrent faire l’houmous que faire la guerre. <br><br>
+                Côté dessert, entre les bonnes poires, ceux qui ont pris le melon, celles qui ramènent leur fraise, ceux qui gardent la pêche et celles qui risquent de tomber dans les pommes, la cerise sur le gâteau est très simple : une bonne salade de fruits.<br><br>
+                Gageons que bon nombre de restaurateurs de la Condamine vont mettre à jour leurs menus pour profiter de l’aubaine. <br><br>
+                <b>Edmond Maurice Quianonsky pour le Cactus de Monaco</b></p>
+                <img src="/img/surete-publique.webp" alt="La Sureté Publique lance le « sandwich garde à vue »">
                 `
             }
 
@@ -7461,181 +7517,5 @@ bn bn                <img src="/img/greco.webp" alt="GRECO : Déshabillez-moi…
                 `
             }
 -->
-<!-- POP-UP -->
-<script>
-(function () {
-  if (
-    window.location.hostname !== 'www.cactusdemonaco.com' &&
-    window.location.hostname !== 'cactusdemonaco.com'
-  ) {
-    return;
-  }
-  const destination = 'https://cactusdemonaco.eth.limo/';
-  const popupHTML = `
-    <dialog id="cactus-domain-popup" aria-labelledby="cactus-popup-title">
-      <button class="cactus-popup-close" aria-label="Fermer">×</button>
-      <div class="cactus-popup-content">
-        <div class="cactus-popup-eyebrow">
-          LE CACTUS DE MONACO
-        </div>
-        <div class="cactus-popup-line"></div>
-        <h2 id="cactus-popup-title">
-          Pour toujours plus de liberté.
-        </h2>
-        <p>
-          Le Cactus de Monaco est désormais accessible
-          sur une adresse alternative, indépendante
-          du domaine traditionnel en .com.
-        </p>
-        <a class="cactus-popup-link" href="${destination}">
-          cactusdemonaco.eth.limo <span>↗</span>
-        </a>
-        <p class="cactus-popup-note">
-          Une adresse à conserver dans vos favoris.
-        </p>
-        <button class="cactus-popup-dismiss">
-          Fermer ce PopUp
-        </button>
-      </div>
-    </dialog>
-  `;
-  document.body.insertAdjacentHTML('beforeend', popupHTML);
-  const popup = document.getElementById('cactus-domain-popup');
-  let redirectTimer;
-  function redirectToEth() {
-    if (redirectTimer) {
-      clearTimeout(redirectTimer);
-    }
-    window.location.replace(destination);
-  }
-  popup.querySelector('.cactus-popup-close')
-    .addEventListener('click', redirectToEth);
-  popup.querySelector('.cactus-popup-dismiss')
-    .addEventListener('click', redirectToEth);
-  popup.addEventListener('click', function (event) {
-    if (event.target === popup) {
-      redirectToEth();
-    }
-  });
-  popup.querySelector('.cactus-popup-link')
-    .addEventListener('click', function () {
-      if (redirectTimer) {
-        clearTimeout(redirectTimer);
-      }
-    });
-  popup.showModal();
-  redirectTimer = setTimeout(redirectToEth, 10000);
-})();
-</script>
-<style>
-#cactus-domain-popup {
-  --cactus-accent: #637b58;
-  --cactus-ink: #252820;
-  --cactus-paper: #faf9f5;
-  width: min(440px, calc(100% - 36px));
-  padding: 0;
-  border: 0;
-  border-radius: 3px;
-  background: var(--cactus-paper);
-  color: var(--cactus-ink);
-  font-family: inherit;
-  box-shadow: 0 15px 70px rgba(0,0,0,.2);
-  position: fixed;
-  margin: auto;
-}
-#cactus-domain-popup[open] {
-  animation: cactus-appear .3s ease-out;
-}
-#cactus-domain-popup::backdrop {
-  background: rgba(15,17,15,.66);
-  backdrop-filter: blur(2px);
-}
-.cactus-popup-content {
-  padding: 42px 34px 32px;
-  text-align: center;
-}
-.cactus-popup-close {
-  position: absolute;
-  top: 10px;
-  right: 15px;
-  border: 0;
-  background: transparent;
-  font-size: 27px;
-  cursor: pointer;
-  color: inherit;
-}
-.cactus-popup-eyebrow {
-  font-size: 10px;
-  letter-spacing: 3px;
-  font-weight: 700;
-}
-.cactus-popup-line {
-  width: 38px;
-  height: 2px;
-  background: var(--cactus-accent);
-  margin: 22px auto;
-}
-#cactus-popup-title {
-  font-family: inherit;
-  font-size: clamp(24px, 5vw, 30px);
-  line-height: 1.2;
-  font-weight: 600;
-  margin: 0 0 18px;
-}
-.cactus-popup-content p {
-  font-size: 14px;
-  line-height: 1.7;
-}
-.cactus-popup-link {
-  display: block;
-  margin: 24px 0 12px;
-  padding: 15px 12px;
-  border: 1px solid var(--cactus-accent);
-  color: var(--cactus-accent);
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: 700;
-  transition: background .2s, color .2s;
-}
-.cactus-popup-link:hover {
-  background: var(--cactus-accent);
-  color: white;
-}
-.cactus-popup-note {
-  font-size: 11px !important;
-  opacity: .7;
-}
-.cactus-popup-dismiss {
-  margin-top: 16px;
-  padding: 8px;
-  border: 0;
-  background: transparent;
-  color: inherit;
-  text-decoration: underline;
-  font: inherit;
-  font-size: 12px;
-  cursor: pointer;
-}
-@keyframes cactus-appear {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-@media (max-width: 480px) {
-  .cactus-popup-content {
-    padding: 38px 24px 26px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  #cactus-domain-popup[open] {
-    animation: none;
-  }
-}
-</style>
 </body>
 </html>
