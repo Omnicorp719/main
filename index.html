@@ -325,6 +325,26 @@
 
 -->
             <div class="article">
+                <button class="first" onclick="openModal(292)"><h2>Edito : La saison de la chasse est ouverte à Monaco !</h2>
+                <img src="/img/edito-la-saison-de-la-chasse-est-ouverte-a-monaco.webp" alt="Edito : La saison de la chasse est ouverte à Monaco !"></button>
+                <p class="preview">C’est historique : depuis plus d’un siècle, et plus précisément l’Ordonnance Souveraine du 1er octobre 1880, la chasse est interdite que le territoire de Monaco. Les choses viennent de changer radicalement depuis quelques mois. L’appareil judiciaire monégasque a déclaré une chasse à l’homme sans précédent, déployant des moyens considérables pour trouver qui ose s’exprimer librement à Monaco.</p>
+                <div class="button-group">
+                    <button onclick="openModal(292)">Lire plus</button>
+                    <button onclick="downloadPDF(292)">Télécharger en PDF</button>
+                </div>
+            </div> 
+
+            <div class="article">
+                <button class="first" onclick="openModal(291)"><h2>L’hôpital est déjà malade, les patients attendront</h2>
+                <img src="/img/l-hopital-est-deja-malade-les-patients-attendront.webp" alt="L’hôpital est déjà malade, les patients attendront"></button>
+                <p class="preview">Livré en grande pompe en juillet dernier, le nouveau Centre hospitalier Princesse Grace souffrirait de quelques dysfonctionnements. Son état nécessite des examens complémentaires. Le pronostic vital du calendrier est engagé.</p>
+                <div class="button-group">
+                    <button onclick="openModal(291)">Lire plus</button>
+                    <button onclick="downloadPDF(291)">Télécharger en PDF</button>
+                </div>
+            </div> 
+
+            <div class="article">
                 <button class="first" onclick="openModal(290)"><h2>Cher Papa Noël</h2>
                 <img src="/img/cher-papa-noel-2.webp" alt="Cher Papa Noël"></button>
                 <p class="preview">Maman m’a dit qu’il était temps que je t’écrive ma lettre, parce que tu avais beaucoup de travail et que si tout le monde s’y prenait au dernier moment, ça ferait des histoires.</p>
@@ -357,7 +377,7 @@
             <div class="article">
                 <button class="first" onclick="openModal(287)"><h2>Portons un toast au Procureur Général !</h2>
                 <img src="/img/portons-un-toast-au-grocureur-general.webp" alt="Portons un toast au Procureur Général !"></button>
-                <p class="preview">D’après nos informateurs à la Sûreté publique, c’est jeudi 17 novembre, à 17 heures, que Stéphane Thibault devrait célébrer son départ. Un événement mondain qui, à n’en pas douter, permettra à quelques éminentes personnalités monégasques de verser une larme de circonstance dans leur coupe de champagne.</p>
+                <p class="preview">D’après nos informateurs à la Sûreté publique, c’est jeudi 17 décembre, à 17 heures, que Stéphane Thibault devrait célébrer son départ. Un événement mondain qui, à n’en pas douter, permettra à quelques éminentes personnalités monégasques de verser une larme de circonstance dans leur coupe de champagne.</p>
                 <div class="button-group">
                     <button onclick="openModal(287)">Lire plus</button>
                     <button onclick="downloadPDF(287)">Télécharger en PDF</button>
@@ -7649,7 +7669,7 @@ bn bn                <img src="/img/greco.webp" alt="GRECO : Déshabillez-moi…
                 id: 'portons-un-toast-au-grocureur-general',
                 title: 'Portons un toast au Procureur Général !',
                 content: `
-                <p>D’après nos informateurs à la Sûreté publique, c’est jeudi 17 novembre, à 17 heures, que Stéphane Thibault devrait célébrer son départ. Un événement mondain qui, à n’en pas douter, permettra à quelques éminentes personnalités monégasques de verser une larme de circonstance dans leur coupe de champagne.<br><br>
+                <p>D’après nos informateurs à la Sûreté publique, c’est jeudi 17 décembre, à 17 heures, que Stéphane Thibault devrait célébrer son départ. Un événement mondain qui, à n’en pas douter, permettra à quelques éminentes personnalités monégasques de verser une larme de circonstance dans leur coupe de champagne.<br><br>
                 Curieusement, les rédacteurs du Cactus n’ont pas été conviés aux festivités. Jean-Raymond Gottlieb non plus, semble-t-il, pas davantage que ceux qui estiment avoir fait les frais de procédures judiciaires à charge. Dommage : ils auraient certainement eu quelques anecdotes à partager entre deux petits fours.<br><br>
                 Les amateurs de mondanités judiciaires et autres professionnels du canapé peuvent néanmoins tenter de retirer leur invitation au Palais de Justice. Pour une fois, leur requête pourrait connaître une issue favorable.<br><br>
                 <b>Un bilan à classer sans suite ?</b><br><br>
@@ -7719,6 +7739,49 @@ bn bn                <img src="/img/greco.webp" alt="GRECO : Déshabillez-moi…
                 Le Petit Arthur, des Moneghetti<br><br>
                 PS : ne m’envoie pas le Père Fouettard, Zwarte Piet, Hans Trapp ou l’affreux Krampus, ici à Monaco ils ne pourront pas dépasser le bout de la rue sans être détecté par les caméras et arrêtés par les carabiniers. Peut-être qu’ils sont dissipés et pas très gentils mais moi je ne souhaite du mal à personne et ici on ne les laissera pas s’exprimer librement.</p>
                 <img src="/img/cher-papa-noel-2.webp" alt="Cher Papa Noël">
+                `
+            },
+            {
+                id: 'l-hopital-est-deja-malade-les-patients-attendront',
+                title: 'L’hôpital est déjà malade, les patients attendront',
+                content: `
+                <p>Livré en grande pompe en juillet dernier, le nouveau Centre hospitalier Princesse Grace souffrirait de quelques dysfonctionnements. Son état nécessite des examens complémentaires. Le pronostic vital du calendrier est engagé.<br><br>
+                C’est une première médicale monégasque : un hôpital qui tombe malade avant même d’avoir accueilli son premier patient.<br><br>
+                En juillet dernier, le prince Albert II remettait symboliquement les clés du nouveau CHPG au personnel soignant. Les discours étaient enthousiastes, les sourires de circonstance et les perspectives radieuses. Le ministre d’État, Christophe Mirmand, promettait alors une « parfaite fiabilité des organisations ».<br><br>
+                Cinq mois plus tard, la parfaite fiabilité a visiblement besoin d’une ordonnance.<br><br>
+                <b>Un diagnostic couvert par le secret médical</b><br><br>
+                Initialement prévu pour janvier 2027, l’accueil du premier patient est désormais repoussé de trois à quatre mois, en raison d’« incidents survenus dans la phase de livraison » et de « travaux complémentaires apparus nécessaires lors de la marche à blanc ».<br><br>
+                Quant à la nature de ces incidents, le gouvernement se garde bien de la préciser. Il faut croire que le bâtiment bénéficie déjà du secret médical.<br><br>
+                Céline Caron-Dagioni, ministre de l’Équipement, de l’Environnement et de l’Urbanisme, évoque des contrôles complémentaires destinés à « lever les réserves et les doutes ».<br><br>
+                On appréciera la délicatesse du vocabulaire. À Monaco, un chantier n’est jamais en retard : son calendrier est recalé. Un équipement ne présente jamais de défauts : il nécessite des contrôles complémentaires. Et quand quelque chose ne fonctionne pas, c’est généralement parce que l’excellence exige un peu plus de temps.<br><br>
+                <b>Prière de ne pas tomber malade avant avril</b><br><br>
+                Les premiers patients sont désormais attendus au deuxième trimestre 2027. Les Monégasques sont donc invités à faire preuve de patience, qualité dont l’étymologie médicale prend ici tout son sens.<br><br>
+                Heureusement, l’ancien hôpital continue de fonctionner. Il présente même, sur son successeur flambant neuf, un avantage technologique considérable : on peut y soigner des gens.<br><br>
+                À terme, en 2033, le nouveau CHPG devrait disposer de 450 lits et places, contre 410 initialement envisagés. Une augmentation bienvenue, même si, pour l’heure, le seul patient du nouvel établissement semble être le bâtiment lui-même.<br><br>
+                <b>La santé n’a pas de prix, mais elle a un budget</b><br><br>
+                La subvention de fonctionnement du CHPG est maintenue à 60 millions d’euros, auxquels s’ajoutent 6,7 millions d’euros de subvention d’équipement.<br><br>
+                Rassurons-nous : les crédits, eux, ne semblent souffrir d’aucun retard de mise en service.<br><br>
+                Le Cactus souhaite naturellement un prompt rétablissement au nouvel hôpital Princesse Grace et espère que sa convalescence se déroulera sans complications. Il serait tout de même fâcheux de devoir inaugurer un service de soins palliatifs pour le calendrier des travaux.</p>
+                <img src="/img/l-hopital-est-deja-malade-les-patients-attendront.webp" alt="L’hôpital est déjà malade, les patients attendront">
+                `
+            },
+            {
+                id: 'edito-la-saison-de-la-chasse-est-ouverte-a-monaco',
+                title: 'Edito : La saison de la chasse est ouverte à Monaco !',
+                content: `
+                <p>C’est historique : depuis plus d’un siècle, et plus précisément l’Ordonnance Souveraine du 1er octobre 1880, la chasse est interdite que le territoire de Monaco. Les choses viennent de changer radicalement depuis quelques mois. L’appareil judiciaire monégasque a déclaré une chasse à l’homme sans précédent, déployant des moyens considérables pour trouver qui ose s’exprimer librement à Monaco.<br><br>
+                ***<br><br>
+                Librement mais pas en toute transparence, car la réalité sociale du Rocher ne permet pas la critique franche et nécessaire. Il est hélas impossible pour certains de parler et d’écrire à visage découvert. Car les rancunes sont tenaces, et les moyens de pressions sont immenses et diffus à la fois. La peur de déplaire, le risque de dénoncer s’appuient sur des réalités aussi simples que brutales : perte de clients, multiplication des procès, assèchement financier, écartement des postes ou des promotions dans la fonction publique, bannissement social car vous devenez un pestiféré… La parole libre est un exercice dangereux.<br><br>
+                Car le problème, c’est que la vérité n’est pas une espèce protégée. C’est pourquoi elle ne court pas les rues en Principauté, elle préfère traditionnellement passer de bouche en oreille, entre gens sûrs, et entre gens déjà d’accord entre eux. Voilà qui ne permet pas la saine confrontation des idées qui a cours dans une société ouverte et saine.<br><br>
+                A ce sujet, une chanson célèbre chanson de Guy Béart, composée en 1967, a connu un certain succès l’année suivante. Il faut dire qu’elle décrit bien un problème bien connu : le premier qui parle de l’éléphant dans la pièce va se prendre en pleine poire toute la haine, toute l’incrédulité et toutes les attaques, avant qu’on ne finisse peut-être par lui donner raison avec le temps. Voici le premier couplet, on ne peut pas faire plus clair. Et ça n’a pas pris une ride.<br><br>
+                <i>Le premier qui dit se trouve toujours sacrifié<br>D’abord on le tue, puis on s’habitue<br>On lui coupe la langue on le dit fou à lier<br>Après sans problèmes, parle le deuxième<br>Le premier qui dit la vérité, il doit être exécuté.</i><br><br>
+                C’est pourquoi les rédacteurs Monégasques et Niçois qui écrivent ici tiennent à rester dans l’ombre, tant que la situation est trop dangereuse pour eux et pour leurs familles qui n’ont pas demandé à subir des courroux aussi disproportionnés que surannés. Nous remercions d’ailleurs les propositions de contributions qui sont arrivées depuis peu. Toutes n’ont pas été retenues évidemment. Certaines sont appelées à se pérenniser, car il y a beaucoup à dire et à redire sur la situation.<br><br>
+                Actuellement, à travers son appareil judiciaire, Monaco fait davantage la chasse à ceux qui essaient de décrire le monde, de pointer du doigt les problèmes, les incohérences, les hypocrisies, la corruption insidieuse, plutôt que régler les problèmes. Une quantité d’auditions anormale a monopolisé le travail des policiers afin de trouver des gens qui osent s’exprimer. Plus le temps passe, plus cette pratique devient ridicule et contre-productive. Et cela renvoie une image terrible de Monaco.<br><br>
+                Il y a 25 siècles déjà, Sophocle illustrait le problème dans son <i>Antigone</i>. Un garde s’adresse à Créon, roi de Thèbes, auquel il vient annoncer que quelqu’un a bravé son interdiction d’ensevelir Polynice. « <i>Personne n’aime le messager qui apporte de mauvaises nouvelles</i>. » Et effectivement, le Garde redoute que Créon ne le punisse pour la nouvelle qu’il lui apporte, alors qu’il n’en est nullement responsable. Aujourd’hui encore, à Monaco, on préfère attaquer le messager que traiter le message. On n’a donc rien appris ?<br><br>
+                Le Cactus n’est pas un justicier, mais il est épris de justice au sens large. Tant que nous le pourrons, nous ferons ce qui est juste, à notre petite échelle. Cela consiste à dire et à montrer. Ça semble peu ? Pour certains c’est déjà trop. Nous ne sommes pas des redresseurs de tort. C’est à d’autres de s’emparer des sujets pour faire que les choses avancent.<br><br>
+                Et en attendant que les coups finissent de pleuvoir, et par peur des épidémies de saturnisme à cause des plombs qui volent… tous aux abris !<br><br>
+                <b><i>Arthur, à Monaco, et Nicolas, depuis Paris</i></b></p>
+                <img src="/img/edito-la-saison-de-la-chasse-est-ouverte-a-monaco.webp" alt="Edito : La saison de la chasse est ouverte à Monaco !">
                 `
             }
 
